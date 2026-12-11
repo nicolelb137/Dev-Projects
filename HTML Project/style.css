@@ -1,0 +1,9 @@
+body {
+  font-family: "Josefin", sans-serif;
+}
+
+#hero-banner {
+  background-image: url("./images/bg-pattern-desktop.svg");
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
